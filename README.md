@@ -97,13 +97,25 @@ Soy estudiante de **Ingeniería en Desarrollo y Gestión de Software Multiplataf
 ### 📊 Actividad y Métricas en GitHub
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=its-emma08&show_icons=true&theme=github_dark&hide_border=false&count_private=true&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=00d2ff&text_color=c9d1d9" alt="GitHub Stats" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=its-emma08&layout=compact&theme=github_dark&hide_border=false&bg_color=0d1117&border_color=30363d&title_color=58a6ff&text_color=c9d1d9" alt="Top Languages" />
+  <p align="center">
+    <img src="https://komarev.com/ghpvc/?username=its-emma08&style=flat-square&color=00d2ff&label=Profile+Views" alt="Profile Views" />
+  </p>
 </div>
 
-<div align="center" style="margin-top: 10px;">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=its-emma08&theme=github-dark-blue&hide_border=false&background=0d1117&border=30363d&stroke=58a6ff&ring=00d2ff&fire=00d2ff&currStreakNum=58a6ff&sideNums=c9d1d9&sideLabels=c9d1d9&dates=8b949e" width="95%" alt="GitHub Streak" />
-</div>
+<table align="center" style="border: none; background: transparent; width: 100%;">
+  <tr style="border: none; background: transparent;">
+    <td align="center" width="50%" style="border: none; background: transparent; padding: 6px;">
+      <a href="https://github.com/its-emma08">
+        <img width="100%" src="https://github-readme-stats.vercel.app/api?username=its-emma08&show_icons=true&hide_rank=true&count_private=true&bg_color=0d1117&border_color=30363d&title_color=00d2ff&icon_color=00d2ff&text_color=c9d1d9&border_radius=8" alt="GitHub Stats" />
+      </a>
+    </td>
+    <td align="center" width="50%" style="border: none; background: transparent; padding: 6px;">
+      <a href="https://github.com/its-emma08">
+        <img width="100%" src="https://streak-stats.demolab.com/?user=its-emma08&background=0d1117&border=30363d&stroke=00d2ff&ring=00d2ff&fire=00d2ff&currStreakLabel=00d2ff&currStreakNum=00d2ff&sideNums=c9d1d9&sideLabels=8b949e&dates=8b949e&border_radius=8" alt="GitHub Streak" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 ---
 
